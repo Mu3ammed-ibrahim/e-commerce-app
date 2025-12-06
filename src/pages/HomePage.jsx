@@ -9,6 +9,7 @@ export default function HomePage() {
   return (
     <>
       <Navbar />
+      <h1 className="text-2xl font-bold text-red-600 text-center">for Admitad 06/12/2025</h1>
       <Hero />
       <OurProducts/>
       <TopSelling />
